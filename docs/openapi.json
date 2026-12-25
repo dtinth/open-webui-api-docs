@@ -3429,101 +3429,13 @@
       }
     },
     "/openai/{path}": {
-      "put": {
-        "tags": [
-          "openai"
-        ],
-        "summary": "Proxy",
-        "description": "Deprecated: proxy all requests to OpenAI API.\nDisabled by default. Set ENABLE_OPENAI_API_PASSTHROUGH=True to enable.",
-        "operationId": "proxy_openai__path__put",
-        "security": [
-          {
-            "HTTPBearer": []
-          }
-        ],
-        "parameters": [
-          {
-            "name": "path",
-            "in": "path",
-            "required": true,
-            "schema": {
-              "type": "string",
-              "title": "Path"
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": "Successful Response",
-            "content": {
-              "application/json": {
-                "schema": {}
-              }
-            }
-          },
-          "422": {
-            "description": "Validation Error",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/HTTPValidationError"
-                }
-              }
-            }
-          }
-        }
-      },
-      "delete": {
-        "tags": [
-          "openai"
-        ],
-        "summary": "Proxy",
-        "description": "Deprecated: proxy all requests to OpenAI API.\nDisabled by default. Set ENABLE_OPENAI_API_PASSTHROUGH=True to enable.",
-        "operationId": "proxy_openai__path__put",
-        "security": [
-          {
-            "HTTPBearer": []
-          }
-        ],
-        "parameters": [
-          {
-            "name": "path",
-            "in": "path",
-            "required": true,
-            "schema": {
-              "type": "string",
-              "title": "Path"
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": "Successful Response",
-            "content": {
-              "application/json": {
-                "schema": {}
-              }
-            }
-          },
-          "422": {
-            "description": "Validation Error",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/HTTPValidationError"
-                }
-              }
-            }
-          }
-        }
-      },
       "post": {
         "tags": [
           "openai"
         ],
         "summary": "Proxy",
         "description": "Deprecated: proxy all requests to OpenAI API.\nDisabled by default. Set ENABLE_OPENAI_API_PASSTHROUGH=True to enable.",
-        "operationId": "proxy_openai__path__put",
+        "operationId": "proxy_openai__path__post",
         "security": [
           {
             "HTTPBearer": []
@@ -3567,7 +3479,95 @@
         ],
         "summary": "Proxy",
         "description": "Deprecated: proxy all requests to OpenAI API.\nDisabled by default. Set ENABLE_OPENAI_API_PASSTHROUGH=True to enable.",
-        "operationId": "proxy_openai__path__put",
+        "operationId": "proxy_openai__path__post",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "path",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Path"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "openai"
+        ],
+        "summary": "Proxy",
+        "description": "Deprecated: proxy all requests to OpenAI API.\nDisabled by default. Set ENABLE_OPENAI_API_PASSTHROUGH=True to enable.",
+        "operationId": "proxy_openai__path__post",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "path",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Path"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "openai"
+        ],
+        "summary": "Proxy",
+        "description": "Deprecated: proxy all requests to OpenAI API.\nDisabled by default. Set ENABLE_OPENAI_API_PASSTHROUGH=True to enable.",
+        "operationId": "proxy_openai__path__post",
         "security": [
           {
             "HTTPBearer": []
@@ -37786,12 +37786,12 @@
       }
     },
     "/api/v1/machines/{server_id}/browser/view/{sid}/{browser_token}/{path}": {
-      "head": {
+      "get": {
         "tags": [
           "machines"
         ],
         "summary": "Browser Http",
-        "operationId": "browser_http_api_v1_machines__server_id__browser_view__sid___browser_token___path__head",
+        "operationId": "browser_http_api_v1_machines__server_id__browser_view__sid___browser_token___path__get",
         "parameters": [
           {
             "name": "server_id",
@@ -37856,7 +37856,7 @@
           "machines"
         ],
         "summary": "Browser Http",
-        "operationId": "browser_http_api_v1_machines__server_id__browser_view__sid___browser_token___path__head",
+        "operationId": "browser_http_api_v1_machines__server_id__browser_view__sid___browser_token___path__get",
         "parameters": [
           {
             "name": "server_id",
@@ -37916,77 +37916,12 @@
           }
         }
       },
-      "delete": {
+      "head": {
         "tags": [
           "machines"
         ],
         "summary": "Browser Http",
-        "operationId": "browser_http_api_v1_machines__server_id__browser_view__sid___browser_token___path__head",
-        "parameters": [
-          {
-            "name": "server_id",
-            "in": "path",
-            "required": true,
-            "schema": {
-              "type": "string",
-              "title": "Server Id"
-            }
-          },
-          {
-            "name": "sid",
-            "in": "path",
-            "required": true,
-            "schema": {
-              "type": "string",
-              "title": "Sid"
-            }
-          },
-          {
-            "name": "browser_token",
-            "in": "path",
-            "required": true,
-            "schema": {
-              "type": "string",
-              "title": "Browser Token"
-            }
-          },
-          {
-            "name": "path",
-            "in": "path",
-            "required": true,
-            "schema": {
-              "type": "string",
-              "title": "Path"
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": "Successful Response",
-            "content": {
-              "application/json": {
-                "schema": {}
-              }
-            }
-          },
-          "422": {
-            "description": "Validation Error",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/HTTPValidationError"
-                }
-              }
-            }
-          }
-        }
-      },
-      "options": {
-        "tags": [
-          "machines"
-        ],
-        "summary": "Browser Http",
-        "operationId": "browser_http_api_v1_machines__server_id__browser_view__sid___browser_token___path__head",
+        "operationId": "browser_http_api_v1_machines__server_id__browser_view__sid___browser_token___path__get",
         "parameters": [
           {
             "name": "server_id",
@@ -38051,7 +37986,7 @@
           "machines"
         ],
         "summary": "Browser Http",
-        "operationId": "browser_http_api_v1_machines__server_id__browser_view__sid___browser_token___path__head",
+        "operationId": "browser_http_api_v1_machines__server_id__browser_view__sid___browser_token___path__get",
         "parameters": [
           {
             "name": "server_id",
@@ -38111,12 +38046,12 @@
           }
         }
       },
-      "get": {
+      "delete": {
         "tags": [
           "machines"
         ],
         "summary": "Browser Http",
-        "operationId": "browser_http_api_v1_machines__server_id__browser_view__sid___browser_token___path__head",
+        "operationId": "browser_http_api_v1_machines__server_id__browser_view__sid___browser_token___path__get",
         "parameters": [
           {
             "name": "server_id",
@@ -38181,7 +38116,72 @@
           "machines"
         ],
         "summary": "Browser Http",
-        "operationId": "browser_http_api_v1_machines__server_id__browser_view__sid___browser_token___path__head",
+        "operationId": "browser_http_api_v1_machines__server_id__browser_view__sid___browser_token___path__get",
+        "parameters": [
+          {
+            "name": "server_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Server Id"
+            }
+          },
+          {
+            "name": "sid",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Sid"
+            }
+          },
+          {
+            "name": "browser_token",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Browser Token"
+            }
+          },
+          {
+            "name": "path",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Path"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "options": {
+        "tags": [
+          "machines"
+        ],
+        "summary": "Browser Http",
+        "operationId": "browser_http_api_v1_machines__server_id__browser_view__sid___browser_token___path__get",
         "parameters": [
           {
             "name": "server_id",
@@ -38313,12 +38313,12 @@
       }
     },
     "/api/v1/machines/{server_id}/chats/{chat_id}/{path}": {
-      "head": {
+      "get": {
         "tags": [
           "machines"
         ],
         "summary": "Proxy Machine",
-        "operationId": "proxy_machine_api_v1_machines__server_id__chats__chat_id___path__head",
+        "operationId": "proxy_machine_api_v1_machines__server_id__chats__chat_id___path__get",
         "security": [
           {
             "HTTPBearer": []
@@ -38370,7 +38370,7 @@
           "machines"
         ],
         "summary": "Proxy Machine",
-        "operationId": "proxy_machine_api_v1_machines__server_id__chats__chat_id___path__head",
+        "operationId": "proxy_machine_api_v1_machines__server_id__chats__chat_id___path__get",
         "security": [
           {
             "HTTPBearer": []
@@ -38417,64 +38417,12 @@
           }
         }
       },
-      "delete": {
+      "head": {
         "tags": [
           "machines"
         ],
         "summary": "Proxy Machine",
-        "operationId": "proxy_machine_api_v1_machines__server_id__chats__chat_id___path__head",
-        "security": [
-          {
-            "HTTPBearer": []
-          }
-        ],
-        "parameters": [
-          {
-            "name": "server_id",
-            "in": "path",
-            "required": true,
-            "schema": {
-              "type": "string",
-              "title": "Server Id"
-            }
-          },
-          {
-            "name": "path",
-            "in": "path",
-            "required": true,
-            "schema": {
-              "type": "string",
-              "title": "Path"
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": "Successful Response",
-            "content": {
-              "application/json": {
-                "schema": {}
-              }
-            }
-          },
-          "422": {
-            "description": "Validation Error",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/HTTPValidationError"
-                }
-              }
-            }
-          }
-        }
-      },
-      "options": {
-        "tags": [
-          "machines"
-        ],
-        "summary": "Proxy Machine",
-        "operationId": "proxy_machine_api_v1_machines__server_id__chats__chat_id___path__head",
+        "operationId": "proxy_machine_api_v1_machines__server_id__chats__chat_id___path__get",
         "security": [
           {
             "HTTPBearer": []
@@ -38526,7 +38474,7 @@
           "machines"
         ],
         "summary": "Proxy Machine",
-        "operationId": "proxy_machine_api_v1_machines__server_id__chats__chat_id___path__head",
+        "operationId": "proxy_machine_api_v1_machines__server_id__chats__chat_id___path__get",
         "security": [
           {
             "HTTPBearer": []
@@ -38573,12 +38521,12 @@
           }
         }
       },
-      "get": {
+      "delete": {
         "tags": [
           "machines"
         ],
         "summary": "Proxy Machine",
-        "operationId": "proxy_machine_api_v1_machines__server_id__chats__chat_id___path__head",
+        "operationId": "proxy_machine_api_v1_machines__server_id__chats__chat_id___path__get",
         "security": [
           {
             "HTTPBearer": []
@@ -38630,7 +38578,59 @@
           "machines"
         ],
         "summary": "Proxy Machine",
-        "operationId": "proxy_machine_api_v1_machines__server_id__chats__chat_id___path__head",
+        "operationId": "proxy_machine_api_v1_machines__server_id__chats__chat_id___path__get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "server_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Server Id"
+            }
+          },
+          {
+            "name": "path",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Path"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "options": {
+        "tags": [
+          "machines"
+        ],
+        "summary": "Proxy Machine",
+        "operationId": "proxy_machine_api_v1_machines__server_id__chats__chat_id___path__get",
         "security": [
           {
             "HTTPBearer": []
@@ -38679,12 +38679,12 @@
       }
     },
     "/api/v1/machines/{server_id}/{path}": {
-      "head": {
+      "get": {
         "tags": [
           "machines"
         ],
         "summary": "Proxy Machine",
-        "operationId": "proxy_machine_api_v1_machines__server_id___path__head",
+        "operationId": "proxy_machine_api_v1_machines__server_id___path__get",
         "security": [
           {
             "HTTPBearer": []
@@ -38736,7 +38736,7 @@
           "machines"
         ],
         "summary": "Proxy Machine",
-        "operationId": "proxy_machine_api_v1_machines__server_id___path__head",
+        "operationId": "proxy_machine_api_v1_machines__server_id___path__get",
         "security": [
           {
             "HTTPBearer": []
@@ -38783,64 +38783,12 @@
           }
         }
       },
-      "delete": {
+      "head": {
         "tags": [
           "machines"
         ],
         "summary": "Proxy Machine",
-        "operationId": "proxy_machine_api_v1_machines__server_id___path__head",
-        "security": [
-          {
-            "HTTPBearer": []
-          }
-        ],
-        "parameters": [
-          {
-            "name": "server_id",
-            "in": "path",
-            "required": true,
-            "schema": {
-              "type": "string",
-              "title": "Server Id"
-            }
-          },
-          {
-            "name": "path",
-            "in": "path",
-            "required": true,
-            "schema": {
-              "type": "string",
-              "title": "Path"
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": "Successful Response",
-            "content": {
-              "application/json": {
-                "schema": {}
-              }
-            }
-          },
-          "422": {
-            "description": "Validation Error",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/HTTPValidationError"
-                }
-              }
-            }
-          }
-        }
-      },
-      "options": {
-        "tags": [
-          "machines"
-        ],
-        "summary": "Proxy Machine",
-        "operationId": "proxy_machine_api_v1_machines__server_id___path__head",
+        "operationId": "proxy_machine_api_v1_machines__server_id___path__get",
         "security": [
           {
             "HTTPBearer": []
@@ -38892,7 +38840,7 @@
           "machines"
         ],
         "summary": "Proxy Machine",
-        "operationId": "proxy_machine_api_v1_machines__server_id___path__head",
+        "operationId": "proxy_machine_api_v1_machines__server_id___path__get",
         "security": [
           {
             "HTTPBearer": []
@@ -38939,12 +38887,12 @@
           }
         }
       },
-      "get": {
+      "delete": {
         "tags": [
           "machines"
         ],
         "summary": "Proxy Machine",
-        "operationId": "proxy_machine_api_v1_machines__server_id___path__head",
+        "operationId": "proxy_machine_api_v1_machines__server_id___path__get",
         "security": [
           {
             "HTTPBearer": []
@@ -38996,7 +38944,59 @@
           "machines"
         ],
         "summary": "Proxy Machine",
-        "operationId": "proxy_machine_api_v1_machines__server_id___path__head",
+        "operationId": "proxy_machine_api_v1_machines__server_id___path__get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "server_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Server Id"
+            }
+          },
+          {
+            "name": "path",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Path"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "options": {
+        "tags": [
+          "machines"
+        ],
+        "summary": "Proxy Machine",
+        "operationId": "proxy_machine_api_v1_machines__server_id___path__get",
         "security": [
           {
             "HTTPBearer": []
@@ -41777,13 +41777,13 @@
       }
     },
     "/api/v1/calendars/{calendar_id}/publish/{token}.ics": {
-      "head": {
+      "get": {
         "tags": [
           "calendars"
         ],
         "summary": "Get Published Calendar",
         "description": "Public: the token in the URL is the credential.",
-        "operationId": "get_published_calendar_api_v1_calendars__calendar_id__publish__token__ics_head",
+        "operationId": "get_published_calendar_api_v1_calendars__calendar_id__publish__token__ics_get",
         "parameters": [
           {
             "name": "calendar_id",
@@ -41825,13 +41825,13 @@
           }
         }
       },
-      "get": {
+      "head": {
         "tags": [
           "calendars"
         ],
         "summary": "Get Published Calendar",
         "description": "Public: the token in the URL is the credential.",
-        "operationId": "get_published_calendar_api_v1_calendars__calendar_id__publish__token__ics_head",
+        "operationId": "get_published_calendar_api_v1_calendars__calendar_id__publish__token__ics_get",
         "parameters": [
           {
             "name": "calendar_id",
